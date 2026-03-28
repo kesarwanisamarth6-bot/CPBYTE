@@ -1,0 +1,143 @@
+body{
+    background-image: url(background1.jpg);
+    background-size: cover;
+}
+#head{
+    height: 400px;
+    width: 1300px;
+    border: 2px  black;
+    position: relative;
+    top: 40px;
+    left: 110px;
+    background-color: rgb(30, 95, 76);
+}
+#free{
+    height: 20px;
+    width: 60px;
+    border: 2px  black;
+    text-align: center;
+    background-color:  rgb(52, 140, 114);
+    position: relative;
+    top: 30px;
+    left: 50px;
+padding: 4px;
+border-radius: 5px;
+color: rgb(12, 58, 44);
+font
+-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#Customer{
+    position: relative;
+    top: 15px;
+    left: 50px;
+    font-size: 18px;
+    color: rgb(164, 220, 181);
+    animation: customer1 15s ease 0s infinite alternate-reverse;
+}   
+
+
+@keyframes customer1 {
+from{left: 700px;}
+to{rigth: 800px;}
+}
+
+.upper{
+    position: relative;
+    bottom: 15px;
+}
+#inner{
+    height: 120px;
+    width: 800px;
+    border: 2px  black;
+    position: relative;
+    left: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: space-evenly; */
+}
+
+.innertext{
+    height: 30px;
+    width: 100px;
+    border: 2px solid rgb(103, 154, 119);
+    padding: 4px;
+    margin: 4px;
+    border-radius: 3px;
+   text-align: center;
+   color: rgb(59, 178, 95);
+   
+} 
+#fra{
+    width: 150px;
+}
+
+#Hib{
+    width:200px ;
+}
+
+#lower{
+    height: 800px;
+    width: 1300px;
+    border: 2px  black;
+    position: relative;     
+    top: 80px;
+    left: 110px;
+    display: flex;
+    justify-content: space-evenly;
+        flex-wrap: wrap;
+}
+
+.circle{
+    height: 300px;
+    width: 300px;
+    border: 2px   black;
+    border-radius: 50%;
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    background-color: hsla(155, 81%, 29%, 0.737);
+    text-align: center  ;
+    color: whitesmoke;
+    margin: 15px;
+    font-size: 25px;
+    transition: border-radius 1s ease-out 0.1s ;
+    
+}
+
+.circle:hover{
+        /* height: 350px; 
+        width: 350px; */
+    border-radius: 20%;
+    background-color: rgb(98, 159, 166);
+    
+    
+}
+ 
+
+
+#last{
+    height: 70px;
+    width: 1300px;
+    border: 2px  black ;
+    position: relative;
+    top:80px;
+    left: 110px;
+    /* background-color: rgb(173, 216, 192); */
+    
+}
+
+#view{
+    height: 50px;
+    width: 220px;
+    border: 2px  black;
+    position: relative;
+    left: 1050px;
+    bottom: 130px;
+    background-color:  rgb(30, 95, 76);
+    color: whitesmoke;
+    border-radius: 5px;
+    text-align: center;
+}
+
+

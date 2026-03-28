@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+    <div id="outer">
+    <div id="portfolio">
+    <div id="big"><h2>CPBYTE</h2></div>
+   <div></div>
+   <div></div>  
+   <div></div>
+   <div></div>
+   <div></div> 
+   <div></div> 
+    <div class="home1"><h5 style="color: orange;"> <a href="home.html">HOME</a></h5> </div>
+    <div class="home1"><H5><a href="events.html">EVENTS</a></H5></div>
+    <div class="home1"><H5><a href="">ABOUT</a></H5></div>
+    <div class="home1"><H5> <a href="senior.html">SENIOR </a></H5></div>
+    <div><a href="glipmse.html">RECRUIT FLOW</a></div>
+    <div id="dom">
+       <select id="domain" onchange="openPage()">
+    <option disabled selected hidden>DOMAIN</option>
+    <option value="websenior.html">WEB DEV</option>
+    <option value="appdev.html">APP DEV</option>
+    <option value="android.html">ANDROID</option>
+    <option value="ml.html">MACHINE LEAR.</option>
+    <option value="uiux.html">UI/UX</option>
+    <option value="genai.html">GEN AI</option>
+    <option value="arvr.html">AR/VR</option>
+</select>
+
+        <div id="ds">
+
+            <select name="DSA" id="dsa">
+                   <option value="" disabled selected  hidden>DSA</option>
+           <option value="java">JAVA</option>
+           <option value="c++">C++</option>
+
+            </select>
+        </div>
+
+    </div>
+        
+    
+    <div id="get" ><H5> <a href="login.html">ENTER PORTAL </a></H5></div>
+   
+    </div>
+     <div id="dream"><h1>Multi-Domain + SKill Growth</h1></div>   
+     <p id="par">We help you master Web, App,UI/UX, ML, and DSA with real projects.</p>
+     <div id="get1">BUILD WITH US </div>
+    <div id="last">
+
+    <div class="lastinner">
+        <h1 class="h1">&#x1F6E0;</h1>
+        <h5>SUPPORT</h5>
+
+      <p>Got questions?</p>
+        <p>Need help with coding or projects?</p>
+        <p>Our support team is here for you.</p>
+    </div>
+    <div class="lastinner">
+        <h1 class="h1">&#128233;</h1>
+        <h5>REACH US </h5>
+
+        <p>+91 80050 62xxx</p>
+        <p>+91 10077 54xxx</p>
+     
+    </div>
+    <div class="lastinner"> 
+        <h1 class="h1">&#128339; </h1>
+        <h5>SCHEDULE</h5>
+
+        <P> Mon-Tue: DSA(Java/C++)</P>
+        <p>Wed-Thurs: Personal Domain </p>
+     <p>Timing: 5.00pm - 7.00pm</p>
+    </div>
+
+        <script>
+        function openPage() {
+            let page = document.getElementById("domain").value;
+            if (page) {
+                window.location.href = page;
+            }
+        }
+    </script>
+</body>
+</html> 

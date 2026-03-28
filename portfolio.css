@@ -1,0 +1,129 @@
+ body{
+    background-color: rgb(137, 137, 135);
+    z-index: 1;
+    
+}
+
+#outer{
+    height: 680px;
+    width: 1300px;
+    border: 2px solid rgb(0, 0, 0);
+    position: relative;
+    top: 55px;
+    left: 110px;
+}
+#search{
+    display: flex;
+    height: 20px;
+    width: 600px;
+    border: 2px  solid rgb(255, 245, 245);
+    position: relative;
+    top: 10px;
+    left: 300px;
+    color: rgb(29, 28, 28);
+    justify-content: center;
+    padding-bottom: 2px;
+
+    
+}   
+.class{
+    height: 14px;
+    width: 14px;
+    border: 1px solid black ;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+#red{
+    background-color: red;
+}
+
+
+#yellow{
+    background-color: yellow;
+}
+
+
+#green{
+    background-color: green;
+}
+
+#port{
+    height: 50px;
+    width: 1300px;
+    border: 1px solid white;
+    display: flex;
+    justify-content: space-evenly;
+
+}   
+#button{
+    height: 30px;
+    position: relative;
+    top: 15px;
+    background-color: orangered;
+}
+
+#inner{
+    height: 450px;
+    width: 1300px;
+    border: 1px solid ;
+    position: relative;
+    background-image: url(backgr.png);
+    z-index: 5;
+    display: flex;
+      justify-content: space-evenly;
+      background-color: rgb(182, 184, 186);
+      z-index: -2;
+}
+
+.about{
+    height: 450px;
+    width: 400px;
+    border: 1px  black;
+    position: relative;
+    /* top: 10px;
+   */
+}
+
+#learn{
+    background-color: orangered;
+}
+
+#hire{
+    background-color: rgb(211, 211, 211);
+}
+#get{
+    color: rgb(250, 0, 0);
+}
+#photo{
+    background-image: url();
+    background-size: cover;
+}
+
+#para{
+    display: flex;
+  flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  
+}
+
+
+#last1{
+    display: flex;
+}
+.last{
+    height: 50px;
+    width: 200px;
+    border:2px  black;
+    position: relative;
+    top: 50px;
+    left: 440px;
+    margin: 30px;
+    
+}
+
+#combine{
+    display: inline-block;
+}
+

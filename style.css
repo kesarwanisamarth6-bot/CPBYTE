@@ -1,0 +1,81 @@
+*{
+   background-color: rgb(180, 180, 248);
+}
+#login{
+   background-color: rgb(231, 231, 231);
+}
+#signup{
+   background-color: rgb(208, 174, 240);
+}
+h1{
+   text-align: center;
+}
+
+.a {
+ background-color: rgb(192, 189, 189);
+}
+
+p a{
+   color: white;
+}
+
+nav ul li a {
+   color: black;
+   
+}
+p+h3{
+   text-decoration:  black underline;
+}
+.a+button{
+   background-color: rgb(237, 128, 211);
+}
+
+span > button{
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+}
+ input[type]{
+ background-color: pink;
+ color: black;
+ }
+
+div p{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color:rgb(155, 71, 151);
+  background-color: rgb(237, 215, 215);
+}
+
+h1:hover{
+   color: white;
+  text-align: center ;
+}
+h1:active{
+   color: pink;
+   
+}
+
+input[type="radio"]:checked+label{
+   color: purple;
+   font-weight: bold;
+}
+
+h1::first-letter{
+   color: blue
+}
+
+p::first-line{
+   color: rgb(25, 100, 23);
+}
+
+p::selection{
+   background-color: black;
+}
+h1::selection{
+   background-color: rgb(14, 132, 206);
+}
+
+
+
+
+
+
+
