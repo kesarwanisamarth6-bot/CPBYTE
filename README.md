@@ -16,7 +16,7 @@ A simple and responsive website built for a college club using HTML and CSS.
 This project is a frontend website created to represent a college club. It showcases basic web design skills including layout structuring, styling, and responsiveness.
 
 ## 🔗 Live Demo
-https://kesarwanisamarth6-bot.github.io/CPBYTE/
+(Coming Soon)
 
 ## 👨‍💻 Author
 Samarth Kesarwani
